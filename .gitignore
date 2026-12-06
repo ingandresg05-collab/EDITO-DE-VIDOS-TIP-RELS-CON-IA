@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.mov
+*.mp3
+*.m4a
+examples/demo.json
+examples/demo.srt
+.env
